@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T23:45:52.889Z",
-  "fxLastUpdated": "2026-12-05T23:45:52.889Z",
+  "lastUpdated": "2026-12-06T15:07:27.201Z",
+  "fxLastUpdated": "2026-12-06T15:07:27.201Z",
   "isFallback": false,
   "fallbackComponent": null,
   "spotPricePerOzGBP": 2922.44,
@@ -22,24 +22,24 @@
   "note": null,
   "dayChange": {
     "24k": {
-      "abs": 4.59,
-      "pct": 3.92
+      "abs": 0.44,
+      "pct": 0.36
     },
     "22k": {
-      "abs": 4.21,
-      "pct": 3.92
+      "abs": 0.4,
+      "pct": 0.36
     },
     "18k": {
-      "abs": 3.44,
-      "pct": 3.92
+      "abs": 0.34,
+      "pct": 0.37
     },
     "14k": {
-      "abs": 2.68,
-      "pct": 3.92
+      "abs": 0.26,
+      "pct": 0.37
     },
     "10k": {
-      "abs": 1.92,
-      "pct": 3.93
+      "abs": 0.19,
+      "pct": 0.38
     }
   }
 }
