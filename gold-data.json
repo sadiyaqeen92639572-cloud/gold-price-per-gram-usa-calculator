@@ -1,45 +1,45 @@
 {
-  "lastUpdated": "2026-12-23T13:00:29.913Z",
-  "fxLastUpdated": "2026-12-23T13:00:29.913Z",
+  "lastUpdated": "2026-12-23T22:30:56.248Z",
+  "fxLastUpdated": "2026-12-23T22:30:56.248Z",
   "isFallback": false,
   "fallbackComponent": null,
-  "spotPricePerOzGBP": 2812.85,
-  "fxRateGBPtoUSD": 1.2786,
+  "spotPricePerOzGBP": 2823.16,
+  "fxRateGBPtoUSD": 1.2762,
   "pricePerGram": {
-    "24k": 115.64,
-    "22k": 106,
-    "18k": 86.73,
-    "14k": 67.45,
-    "10k": 48.22
+    "24k": 115.84,
+    "22k": 106.18,
+    "18k": 86.88,
+    "14k": 67.57,
+    "10k": 48.31
   },
   "cashPricePerGram": {
-    "24k": 98.29,
-    "22k": 90.1,
-    "18k": 73.72,
-    "14k": 57.33,
-    "10k": 40.99
+    "24k": 98.46,
+    "22k": 90.25,
+    "18k": 73.85,
+    "14k": 57.44,
+    "10k": 41.06
   },
   "note": null,
   "dayChange": {
     "24k": {
-      "abs": -1.03,
-      "pct": -0.88
+      "abs": 0.93,
+      "pct": 0.81
     },
     "22k": {
-      "abs": -0.95,
-      "pct": -0.89
+      "abs": 0.85,
+      "pct": 0.81
     },
     "18k": {
-      "abs": -0.78,
-      "pct": -0.89
+      "abs": 0.7,
+      "pct": 0.81
     },
     "14k": {
-      "abs": -0.61,
-      "pct": -0.9
+      "abs": 0.55,
+      "pct": 0.82
     },
     "10k": {
-      "abs": -0.43,
-      "pct": -0.88
+      "abs": 0.39,
+      "pct": 0.81
     }
   }
 }
